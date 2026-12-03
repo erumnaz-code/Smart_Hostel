@@ -1,21 +1,30 @@
 # Smart Hostel Management System
 
-My first academic software project, developed as part of a university semester project.
+A Java-based academic project developed as part of my software engineering studies. The application demonstrates object-oriented programming concepts through a graphical hostel management system connected to a MySQL database.
 
-## Overview
+## Tech Stack
 
-A Java-based hostel management application built using Object-Oriented Programming concepts. The project uses a graphical user interface and a MySQL database for data storage.
+- **Language:** Java
+- **GUI:** Java Swing
+- **Database:** MySQL
+- **Database Connectivity:** JDBC
+- **Core Concepts:** Object-Oriented Programming (OOP)
 
-## Technologies Used
+## Project Overview
 
-- Java
-- Object-Oriented Programming (OOP)
-- Java Swing
-- JDBC (Java Database Connectivity)
-- MySQL
+This project was my first academic software project. It was developed collaboratively and gave me practical experience applying Java OOP concepts, building a desktop GUI, and connecting an application to a relational database.
 
-## Project Context
+## What I Practiced
 
-This was a collaborative academic project. This repository is included in my GitHub portfolio as my first software project.
+- Organizing application code using OOP principles
+- Building desktop interfaces with Java Swing
+- Connecting Java applications to MySQL through JDBC
+- Working with a database-backed application workflow
+
+## Repository
+
+Explore the source code in this repository.
 
 ---
+
+*Academic project | Java | Swing | JDBC | MySQL*
