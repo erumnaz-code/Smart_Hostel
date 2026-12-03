@@ -14,17 +14,9 @@ The **Smart Hostel Management System** is a Java-based desktop application devel
 
 ---
 
-## Group Members
+## Project Context
 
-| # | Full Name        | CMS / Student ID | Section  |
-| - | ---------------- | ---------------- | ---------|
-| 1 | Erum Naz         | 053-25-0010      | A        |
-| 2 | Falaq Aftab Qazi | 053-25-0011      | A        |
-| 3 | Muhammad Tarique | 053-25-0031      | A        |
-
----
-
-
+This is my first academic software project, developed collaboratively as part of a university semester project. The repository is included in my portfolio to document the application, its architecture, technologies, and the concepts I learned while working with and studying the implementation.
 
 ---
 
@@ -261,16 +253,16 @@ SmartHostel/
 
 ## GitHub Repository
 
-> **GitHub:**  [https://github.com/erumnaz-code/Smart_Hostel)
+> **GitHub:**  [https://github.com/erumnaz-code/Smart_Hostel](https://github.com/erumnaz-code/Smart_Hostel)
 
 ---
 
-## Academic Integrity Statement
+## Project Note
 
-This project was developed entirely by the group members listed above as a requirement for the **Object-Oriented Programming** course. All code, design decisions, and documentation are original work produced for academic purposes. Any external resources or references used have been appropriately acknowledged. This project is not intended for commercial use.
+This application was developed as a collaborative academic project for an Object-Oriented Programming course. This repository documents the project and the technical concepts explored during its development.
 
 ---
 
 <div align="center">
-  <sub>Developed with ❤️ for OOP Semester Project — [Your University Name]</sub>
+  <sub>Developed with ❤️ for OOP Semester Project — Sukkur IBA University</sub>
 </div>
